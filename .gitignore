@@ -33,3 +33,5 @@ Thumbs.db
 
 # CI SDK checkout
 /.esp-idf/
+
+.claude
